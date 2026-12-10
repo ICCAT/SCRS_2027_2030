@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCRS Assessment Calendar Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">
+<style>:root{--color-bg:#f6f7f9;--color-panel:#fff;--color-fg:#18202b;--color-fg-muted:#5d6776;--color-border-line:#dde2e8;--color-ok:#2e7d4f;--color-warn:#b07a12;--color-bad:#b4372f;
+--cds-chart-muted:#a9b2bf;--cds-chart-grid:#e7eaef;--cds-chart-axis:#9aa3b0;--cds-chart-reference:#4a5568;--cds-surface-popover:#fff;--cds-border:#d3d9e1;--cds-shadow-popover:0 6px 20px rgba(20,30,45,.14);--cds-text-secondary:#5d6776;
+--s0:#2563a8;--s1:#c2620c;--s2:#2f8a5b;--s3:#7a4fb3;--s4:#6b7a8f;--s5:#b23a6e;--s6:#1d8a96;--s7:#8a7a1d;
+--font-anthropic-sans:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;--font-anthropic-serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+--cds-font-size-caption:12.5px;--cds-font-size-body:14.5px;--cds-font-size-heading:16px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:22px;--cds-pad-xs:4px;--cds-pad-sm:8px;--cds-pad-md:14px;--cds-pad-lg:20px;--cds-radius:8px;--cds-dur-slow:.3s;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--color-bg:#11151b;--color-panel:#181e27;--color-fg:#e6eaf0;--color-fg-muted:#9aa5b4;--color-border-line:#2c3542;--color-ok:#5cc28a;--color-warn:#e0b04f;--color-bad:#ee7b72;--cds-chart-muted:#5f6b7b;--cds-chart-grid:#252d39;--cds-chart-axis:#6c7787;--cds-chart-reference:#c2cad6;--cds-surface-popover:#1f2631;--cds-border:#364152;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.45);--cds-text-secondary:#9aa5b4;--s0:#6fa8e8;--s1:#f0a05a;--s2:#6cc79a;--s3:#b393e6;--s4:#93a2b6;--s5:#e48ab3;--s6:#5fc6d1;--s7:#d1c160;color-scheme:dark}}
+:root[data-theme="dark"]{--color-bg:#11151b;--color-panel:#181e27;--color-fg:#e6eaf0;--color-fg-muted:#9aa5b4;--color-border-line:#2c3542;--color-ok:#5cc28a;--color-warn:#e0b04f;--color-bad:#ee7b72;--cds-chart-muted:#5f6b7b;--cds-chart-grid:#252d39;--cds-chart-axis:#6c7787;--cds-chart-reference:#c2cad6;--cds-surface-popover:#1f2631;--cds-border:#364152;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.45);--cds-text-secondary:#9aa5b4;--s0:#6fa8e8;--s1:#f0a05a;--s2:#6cc79a;--s3:#b393e6;--s4:#93a2b6;--s5:#e48ab3;--s6:#5fc6d1;--s7:#d1c160;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:14.5px;line-height:1.5;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+.dash-skeleton{color:transparent;background:var(--cds-chart-grid);border-radius:4px;min-width:2.5rem;display:inline-block}
+.sc-foot{max-width:1280px;margin:28px auto 0;font-size:12px;color:var(--color-fg-muted)}
+@media print{body{background:#fff}.sc-card,.sc-kpi{break-inside:avoid}}
+
+
+.sc { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-lg); max-width: 1280px; margin-inline: auto; }
+.sc-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.sc-eyebrow { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-xs); letter-spacing: .04em; text-transform: uppercase; }
+.sc-take { margin: var(--cds-gap-sm) 0 0; max-width: 80ch; font-size: var(--cds-font-size-body); }
+.sc-take b { font-weight: var(--cds-font-weight-medium); }
+.sc-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: var(--cds-gap-md); }
+.sc-kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+.sc-kpi .lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.sc-kpi .val { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.sc-kpi .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.sc-kpi.warn .val { color: var(--color-bad); }
+.sc-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.sc-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.sc-card .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); max-width: 100ch; }
+.sc-scroll { overflow-x: auto; }
+.legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: var(--cds-gap-md); align-items: center; }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 4px; }
+.diamond { color: var(--color-warn); font-weight: var(--cds-font-weight-medium); }
+.board { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); gap: var(--cds-gap-md); }
+.yr { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; min-width: 0; }
+.yr-sec { display: flex; flex-direction: column; gap: var(--cds-gap-xs); min-width: 0; }
+.yr-mse { border-top: 1px solid var(--color-border-line); margin-top: 10px; padding-top: 4px; }
+.yr-mse .subh:first-child { margin-top: 0; }
+.yr-h { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid var(--color-fg); padding-bottom: 4px; margin-bottom: 4px; }
+.yr-h .y { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+.yr-h .n { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-align: right; }
+.ucard { --c: var(--cds-chart-muted); border: 1px solid var(--color-border-line); border-left: 4px solid var(--c); border-radius: var(--cds-radius); padding: 5px 8px; background: var(--color-bg); display: flex; flex-direction: column; gap: 1px; }
+.ucard .u { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); display: flex; justify-content: space-between; gap: 6px; }
+.ucard .t { font-size: var(--cds-font-size-caption); color: var(--color-fg); }
+.ucard .g { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.subh { font-size: 10px; letter-spacing: .05em; text-transform: uppercase; color: var(--color-fg-muted); margin-top: 6px; }
+.task { font-size: var(--cds-font-size-caption); border: 1px dashed var(--cds-chart-axis); border-radius: 999px; padding: 1px 8px; width: fit-content; max-width: 100%; }
+.mcard { --c: var(--cds-chart-muted); border: 1px solid var(--color-border-line); border-left: 4px solid var(--c); border-radius: var(--cds-radius); padding: 4px 8px; background: color-mix(in srgb, var(--c) 12%, var(--color-bg)); display: flex; flex-direction: column; gap: 1px; }
+.mcard .u { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); display: flex; justify-content: space-between; gap: 6px; }
+.mcard .t { font-size: var(--cds-font-size-caption); color: var(--color-fg); }
+.cond { color: var(--color-fg-muted); font-weight: 400; }
+.mse-tbl td.y { min-width: 6.2rem; }
+.sc-table.mse-tbl td.k { white-space: normal; min-width: 8rem; max-width: 11rem; }
+.mse-tbl td.mp { min-width: 9rem; }
+.mse-tbl tfoot th, .mse-tbl tfoot td { position: static; font-weight: var(--cds-font-weight-medium); border-bottom: 0; }
+.mse-tbl tfoot td { text-align: center; font-variant-numeric: tabular-nums; }
+.chip { --c: var(--cds-chart-axis); display: inline-block; border-radius: 4px; padding: 1px 6px; margin: 1px 2px 1px 0; font-size: 11px; background: color-mix(in srgb, var(--c) 18%, transparent); border: 1px solid var(--c); white-space: nowrap; }
+.chip.other { background: transparent; border-style: dashed; color: var(--color-fg-muted); }
+.sc-bars { position: relative; min-height: 260px; }
+.sc-int { min-height: 220px; }
+.sc-bars svg text { fill: var(--color-fg-muted); font-size: 11px; font-family: var(--font-anthropic-sans); }
+.sc-bars svg text.val { fill: var(--color-fg); font-variant-numeric: tabular-nums; }
+.sc-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); max-width: 20rem; }
+.sc-tip .t { color: var(--cds-text-secondary); margin-bottom: 2px; }
+.sc-matrix { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 1200px; font-size: var(--cds-font-size-caption); }
+.sc-matrix th, .sc-matrix td { padding: 3px 1px; text-align: center; border-bottom: 1px solid var(--color-border-line); }
+.sc-matrix thead th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); font-size: 10px; writing-mode: vertical-rl; transform: rotate(180deg); padding: 4px 0; }
+.sc-matrix thead th:first-child { writing-mode: horizontal-tb; transform: none; text-align: left; }
+.sc-matrix .fut { background: color-mix(in srgb, var(--cds-chart-grid) 55%, transparent); }
+.sc-matrix .first-fut { border-left: 2px solid var(--cds-chart-reference); }
+.sc-matrix tbody th { text-align: left; font-weight: var(--cds-font-weight-medium); white-space: nowrap; padding-right: 8px; }
+.sc-matrix tbody th .lbl { display: block; font-weight: 400; color: var(--color-fg-muted); font-size: 11px; }
+.sc-matrix tr.grp th { padding-top: var(--cds-pad-sm); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; font-size: 10px; border-bottom: 0; }
+.sc-matrix tr.count th, .sc-matrix tr.count td { font-weight: var(--cds-font-weight-medium); border-bottom: 0; padding-top: var(--cds-pad-sm); font-variant-numeric: tabular-nums; }
+.cc { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5rem; height: 1.2rem; padding: 0 3px; border-radius: 4px; font-size: 9.5px; font-weight: var(--cds-font-weight-medium); margin: 1px; color: var(--color-fg); }
+.cc.past { background: color-mix(in srgb, var(--cds-chart-muted) 45%, transparent); }
+.cc.plan { background: color-mix(in srgb, var(--c) 28%, transparent); border: 1px solid var(--c); }
+.cc.task { background: transparent; border: 1px dashed var(--cds-chart-axis); }
+.cc.rec { outline: 2px solid var(--color-warn); outline-offset: 1px; }
+.sc-table { border-collapse: collapse; width: 100%; min-width: 980px; font-size: var(--cds-font-size-caption); }
+.sc-table th, .sc-table td { text-align: left; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.sc-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); position: sticky; top: 0; background: var(--color-panel); }
+.sc-table td.num { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+.sc-table td.k { font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.pill { display: inline-block; border-radius: 999px; padding: 1px 8px; font-size: 11px; white-space: nowrap; border: 1px solid var(--color-border-line); }
+.pill.bad { color: var(--color-bad); border-color: var(--color-bad); }
+.pill.warn { color: var(--color-warn); border-color: var(--color-warn); }
+.pill.ok { color: var(--color-ok); border-color: var(--color-ok); }
+.issues { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px; font-size: var(--cds-font-size-body); max-width: 110ch; }
+.codes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 6px var(--cds-gap-lg); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-sm); }
+.codes b { font-weight: var(--cds-font-weight-medium); display: inline-block; min-width: 5.5rem; }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+</style>
+<script>{{D3_JS}}</script>
+<script>window.__SCRS_DATA__ = {{DATA_JSON}};</script>
+<script>
+(() => {
+  const datasets = window.__SCRS_DATA__; const calcs = {}, cache = {}, listeners = [];
+  const resolve = (id) => { if (id in datasets) return datasets[id]; if (id in cache) return cache[id]; const c = calcs[id]; if (!c) return null; cache[id] = c.fn(...c.inputs.map(resolve)); return cache[id]; };
+  window.dash = {
+    colors: ['var(--s0)','var(--s1)','var(--s2)','var(--s3)','var(--s4)','var(--s5)','var(--s6)','var(--s7)'],
+    calc: (id, spec) => { calcs[id] = spec; },
+    data: (id) => { const d = resolve(id); return d == null ? { status: 'missing', data: [] } : { status: 'ok', data: d, meta: [] }; },
+    onData: (fn) => { listeners.push(fn); }, params: () => ({}), setParams: () => {}, resetParams: () => {}, setLink: () => {}, refresh: () => {}, loader: () => {},
+  };
+  const run = () => listeners.forEach((fn) => { try { fn(); } catch (e) { console.error(e); } });
+  window.addEventListener('DOMContentLoaded', run);
+  let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(run, 150); });
+})();
+</script>
+</head>
+<body><div id="dash-root">
+
+
+<div class='sc'>
+  <header class='sc-head'>
+    <p class='sc-eyebrow'>SCRS · Draft for discussion · 1 December 2026</p>
+    <h1 id='top'>Stock assessment calendar 2027–2032</h1>
+    <p class='sc-take' id='takeaway'><span class='dash-skeleton'>—</span></p>
+  </header>
+
+  <section class='sc-kpis' id='kpis'>
+    <div class='sc-kpi'><span class='lab'>Species Group assessments per year, 2027–2032</span><span class='val dash-skeleton' data-source='kpis' data-field='prop_sg_mean'>—</span><span class='sub' id='sub-sg'>—</span></div>
+    <div class='sc-kpi'><span class='lab'>Stock assessments planned</span><span class='val dash-skeleton' data-source='kpis' data-field='planned'>—</span><span class='sub' id='sub-planned'>—</span></div>
+    <div class='sc-kpi'><span class='lab'>MSE tasks planned</span><span class='val dash-skeleton' data-source='kpis' data-field='mse_tasks'>—</span><span class='sub' id='sub-mse'>—</span></div>
+    <div class='sc-kpi'><span class='lab'>Species Groups with assessment or MSE work, per year</span><span class='val dash-skeleton' data-source='kpis' data-field='sg_any_mean'>—</span><span class='sub' id='sub-any'>—</span></div>
+    <div class='sc-kpi'><span class='lab'>Years from last to next assessment</span><span class='val dash-skeleton' data-source='kpis' data-field='mean_gap'>—</span><span class='sub' id='sub-gap'>—</span></div>
+  </section>
+
+  <section class='sc-card' id='proposed'>
+    <h2>Proposed calendar, 2027–2032</h2>
+    <p class='note'>Top cards are stock assessments, coloured by type of work. Below them, tinted cards are MSE tasks (MP adoption, MP review, MP run, OM reconditioning): they take the same modellers but do not produce a new stock status. ◆ = year set by a Recommendation or a Commission request; * = conditional on the southern albacore MP being adopted in 2027.</p>
+    <div class='legend' id='legend-board'></div>
+    <div class='board' id='board' data-source='entries stocks'></div>
+  </section>
+
+  <section class='sc-card' id='mse'>
+    <h2>MSE and management procedures, 2027–2032</h2>
+    <p class='note'>Stocks with an adopted MP or an MSE in development, and the MSE work planned for each year. Status checks under an MP are also counted as assessments. Other assessments of these stocks are shown dashed, for reference.</p>
+    <div class='legend' id='legend-mse'></div>
+    <div class='sc-scroll' data-source='mse entries'>
+      <table class='sc-table mse-tbl' id='mse-table'><thead><tr id='mse-head'></tr></thead><tbody id='mse-body'></tbody><tfoot id='mse-foot'></tfoot></table>
+    </div>
+  </section>
+
+  <section class='sc-card' id='pace'>
+    <h2>Species Group assessments per year, 2000–2032</h2>
+    <p class='note'>Species Groups with at least one assessment (full, update, status check or data-limited) in the year; stocks assessed together count once. MSE tasks are not included.</p>
+    <div class='sc-bars' id='bars' data-source='per_year'></div>
+  </section>
+
+  <section class='sc-card' id='intervals'>
+    <h2>Years between assessments of the same stock</h2>
+    <p class='note'>Mean interval between consecutive assessments of a stock, grouped by the year of the later one. The proposal bar is the mean number of years from each stock's last assessment to its next planned one.</p>
+    <div class='sc-bars sc-int' id='int-chart' data-source='intervals'></div>
+  </section>
+
+  <section class='sc-card' id='timeline'>
+    <h2>Work by stock, 2000–2032</h2>
+    <p class='note'>Grey cells are past work; coloured cells are planned. Outlined in amber: year set by a Recommendation or a Commission request.</p>
+    <div class='legend' id='legend-matrix'></div>
+    <div class='sc-scroll' data-source='entries stocks'>
+      <table class='sc-matrix' id='matrix'><thead><tr id='m-head'></tr></thead><tbody id='m-body'></tbody><tfoot><tr class='count' id='m-count'></tr></tfoot></table>
+    </div>
+  </section>
+
+  <section class='sc-card' id='recs'>
+    <h2>Measures in force and assessment timing</h2>
+    <p class='note'>As recorded in the assessment schedule (version 1, revised November 2026), including decisions of the 2026 Commission meeting. Measure numbers and clauses were not checked against the ICCAT Compendium.</p>
+    <div class='sc-scroll' style='max-height: 36rem;'>
+      <table class='sc-table' id='rec-table' data-source='rec_table' data-row-key='stock'>
+        <thead><tr>
+          <th data-field='stock'>Stock</th>
+          <th data-field='recommendation'>Measure in force</th>
+          <th data-field='tac_period'>TAC period</th>
+          <th data-field='limit_t'>Limit (t)</th>
+          <th data-field='next_tac_revision'>Next TAC revision</th>
+          <th data-field='mse_measure'>MP / ECP</th>
+          <th data-field='planned'>Planned 2027–2032</th>
+          <th data-field='timing'>Timing basis</th>
+          <th data-field='basis'>Clause or note</th>
+        </tr></thead>
+        <tbody id='rec-body'></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class='sc-card' id='issues'>
+    <h2>Points for attention</h2>
+    <ol class='issues' id='issue-list' data-source='issues' style='margin-top: var(--cds-gap-md);'></ol>
+  </section>
+
+  <section class='sc-card' id='codes'>
+    <h2>Codes and counting</h2>
+    <div class='codes'>
+      <div><b>SA</b> Full stock assessment (benchmark)</div>
+      <div><b>SA upd</b> Update: catch, size and index data added to the previous models</div>
+      <div><b>MSE stck</b> Status check under an adopted MP</div>
+      <div><b>SA DL</b> Data-limited assessment</div>
+      <div><b>MP adoption</b> Adoption of a management procedure by the Commission</div>
+      <div><b>MP rev</b> MP review: reconditioning of the operating models and review of the MP</div>
+      <div><b>MP iter</b> MP run (iteration) to calculate the TAC</div>
+      <div><b>data review</b> Data review before a planned or possible assessment</div>
+      <div><b>*</b> Conditional on the southern albacore MP being adopted in 2027</div>
+      <div><b>OM rec</b> Data update to recondition the operating models of an MSE in development (blue shark)</div>
+      <div><b>Source</b> Assessment schedule, version 1 (revised, November 2026); the 2027 blue shark update is counted as an MSE task. SBT excluded (CCSBT).</div>
+    </div>
+  </section>
+</div>
+
+<script>
+dash.calc('per_year', {
+  inputs: ['entries'],
+  title: 'Assessments per year',
+  description: 'Species Groups with at least one assessment in the year, stock assessments and MSE tasks, 2000-2032.',
+  fn: (entries) => {
+    const out = [];
+    for (let year = 2000; year <= 2032; year++) {
+      const rows = entries.filter((e) => e.year === year);
+      const ass = rows.filter((e) => e.kind === 'assessment');
+      out.push({ year, period: year <= 2026 ? 'past' : 'proposed', species_groups: new Set(ass.map((e) => e.species_group)).size,
+        stock_assessments: ass.length, mse_tasks: rows.filter((e) => e.kind === 'mse').length, status_checks: ass.filter((e) => e.code === 'MSE stck').length,
+        sg_any: new Set(rows.filter((e) => e.kind !== 'other').map((e) => e.species_group)).size,
+        groups: [...new Set(ass.map((e) => e.species_group))].join(', ') });
+    }
+    return out;
+  },
+});
+dash.calc('intervals', {
+  inputs: ['entries'],
+  title: 'Years between assessments',
+  description: 'Mean interval between consecutive assessments of a stock by period of the later one; proposal = mean years from last past assessment to next planned one.',
+  fn: (entries) => {
+    const by = {};
+    entries.filter((e) => e.kind === 'assessment').forEach((e) => { (by[e.stock] = by[e.stock] || []).push(e.year); });
+    const ivs = [];
+    Object.values(by).forEach((ys) => { ys = [...new Set(ys)].sort((a, b) => a - b); for (let i = 1; i < ys.length; i++) if (ys[i] <= 2026) ivs.push({ end: ys[i], gap: ys[i] - ys[i - 1] }); });
+    const mean = (a) => Math.round((a.reduce((x, y) => x + y, 0) / a.length) * 10) / 10;
+    const out = [['2000–2009', 2000, 2009], ['2010–2016', 2010, 2016], ['2017–2026', 2017, 2026]].map(([period, a, b]) => {
+      const g = ivs.filter((v) => v.end >= a && v.end <= b).map((v) => v.gap);
+      return { period, kind: 'past', mean: mean(g), n: g.length };
+    });
+    const gaps = [];
+    Object.values(by).forEach((ys) => { const past = ys.filter((y) => y <= 2026), fut = ys.filter((y) => y >= 2027); if (past.length && fut.length) gaps.push(Math.min(...fut) - Math.max(...past)); });
+    out.push({ period: 'Proposal 2027–2032', kind: 'proposed', mean: mean(gaps), n: gaps.length });
+    return out;
+  },
+});
+dash.calc('kpis', {
+  inputs: ['per_year', 'intervals', 'entries', 'stocks'],
+  title: 'Headline indicators',
+  description: 'Mean Species Group assessments per year by period, planned stock assessments by type, MSE tasks, and mean years to the next assessment.',
+  fn: (per_year, intervals, entries, stocks) => {
+    const m = (a, b) => { const r = per_year.filter((d) => d.year >= a && d.year <= b); return Math.round((r.reduce((s, d) => s + d.species_groups, 0) / r.length) * 10) / 10; };
+    const plan = entries.filter((e) => e.year >= 2027 && e.kind === 'assessment');
+    const c = (code) => plan.filter((e) => e.code === code).length;
+    return [{
+      prop_sg_mean: m(2027, 2032), past_sg_mean: m(2000, 2026), sg_2017: m(2017, 2026), sg_2020: m(2020, 2026),
+      planned: plan.length, full: c('SA'), status_checks: c('MSE stck'), updates: c('SA upd'),
+      mse_tasks: entries.filter((e) => e.year >= 2027 && e.kind === 'mse').length,
+      mse_adopt: entries.filter((e) => e.year >= 2027 && e.code === 'MP adoption').length, mse_rev: entries.filter((e) => e.year >= 2027 && e.code === 'MP rev').length, mse_iter: entries.filter((e) => e.year >= 2027 && e.code === 'MP iter').length, mse_om: entries.filter((e) => e.year >= 2027 && e.code === 'OM rec').length,
+      sg_any_mean: Math.round((per_year.filter((d) => d.year >= 2027).reduce((s, d) => s + d.sg_any, 0) / 6) * 10) / 10,
+      after_tac: stocks.filter((s) => s.timing === 'After the TAC period').length,
+      mean_gap: intervals.find((r) => r.kind === 'proposed').mean, n_gap: intervals.find((r) => r.kind === 'proposed').n,
+      int_2017: intervals.find((r) => r.period === '2017–2026').mean, int_2000: intervals.find((r) => r.period === '2000–2009').mean,
+      no_plan: stocks.filter((s) => !entries.some((e) => e.stock === s.stock && e.year >= 2027 && e.kind === 'assessment')).length,
+    }];
+  },
+});
+dash.calc('rec_table', {
+  inputs: ['recs', 'stocks', 'entries'],
+  title: 'Recommendations and planned work',
+  description: 'Recommendations in force joined with the planned work of each stock 2027-2032 and the basis for its timing.',
+  fn: (recs, stocks, entries) => stocks.map((s) => {
+    const r = recs.find((x) => x.stock === s.stock) || {};
+    const plan = {}; entries.filter((e) => e.stock === s.stock && e.year >= 2027).forEach((e) => { (plan[e.year] = plan[e.year] || []).push(e.code + (e.conditional ? '*' : '') + (e.rec_defined ? ' ◆' : '')); });
+    return { stock: s.stock, recommendation: r.recommendation || '—', tac_period: r.tac_period || '—', limit_t: r.limit_t, next_tac_revision: r.next_tac_revision || '—', mse_measure: r.mse_measure || '—',
+      planned: Object.keys(plan).sort().map((y) => y + ': ' + plan[y].join(' + ')).join('; ') || 'none', timing: s.timing, basis: s.basis };
+  }),
+});
+</script>
+
+<script>
+(() => {
+  const YEARS = d3.range(2000, 2033);
+  const GROUPS = ['Tropical tunas', 'Albacore', 'Bluefin tuna', 'Swordfish', 'Billfish', 'Small tunas', 'Sharks'];
+  const TYPE = { 'SA': ['Full assessment', 0, 'SA'], 'SA upd': ['Update', 2, 'U'], 'MSE stck': ['Status check (MP)', 1, 'SC'], 'SA DL': ['Data-limited', 4, 'DL'], 'MP adoption': ['MP adoption', 3, 'AD'], 'MP rev': ['MP review', 3, 'RV'], 'MP iter': ['MP run', 3, 'MP'], 'OM rec': ['OM reconditioning', 3, 'OM'], 'data review': ['Data review', null, 'DR'] };
+  const col = (code) => (TYPE[code] && TYPE[code][1] != null ? dash.colors[TYPE[code][1]] : 'var(--cds-chart-axis)');
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const swatch = (c) => { const s = el('span', 'sw'); s.style.background = c; return s; };
+  const lb = document.getElementById('legend-board');
+  ['SA', 'MSE stck', 'SA upd', 'MP iter'].forEach((k) => { const x = el('span'); x.append(swatch(col(k)), document.createTextNode(k === 'MP iter' ? 'MSE task' : TYPE[k][0])); lb.append(x); });
+  lb.append(el('span', 'diamond', '◆ set by Recommendation'), el('span', 'cond', '* conditional on ALB-S MP adoption'));
+  const lmse = document.getElementById('legend-mse');
+  ['MP adoption', 'MP rev', 'MP iter', 'OM rec', 'MSE stck'].forEach((k) => { const c = el('span', 'chip', TYPE[k][0]); c.style.setProperty('--c', col(k)); lmse.append(c); });
+  lmse.append(el('span', 'chip other', 'Other assessment'), el('span', 'diamond', '◆ set by Recommendation'), el('span', 'cond', '* conditional on ALB-S MP adoption in 2027'));
+  const lm = document.getElementById('legend-matrix');
+  Object.entries(TYPE).forEach(([k, v]) => { const x = el('span'); const c = el('span', 'cc ' + (v[1] == null ? 'task' : 'plan'), v[2]); if (v[1] != null) c.style.setProperty('--c', col(k)); x.append(c, document.createTextNode(' ' + v[0])); lm.append(x); });
+  const bars = document.getElementById('bars'), ic = document.getElementById('int-chart');
+  const tip = el('div', 'sc-tip'); tip.hidden = true;
+
+  const barChart = (box, data, xKey, yKey, opts) => {
+    const W = box.clientWidth || 640, H = opts.H, m = { t: 22, r: 10, b: 26, l: 28 };
+    const x = d3.scaleBand(data.map((d) => d[xKey]), [m.l, W - m.r]).padding(opts.pad);
+    const yMax = Math.max(opts.min, d3.max(data, (d) => d[yKey]));
+    const y = d3.scaleLinear([0, yMax], [H - m.b, m.t]);
+    const svg = d3.create('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
+    const ticks = d3.range(0, yMax + 1, opts.step);
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (d) => y(d)).attr('y2', (d) => y(d)).attr('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', m.l - 8).attr('y', (d) => y(d)).attr('dy', '0.35em').attr('text-anchor', 'end').text((d) => d);
+    const bw = Math.min(opts.maxw, x.bandwidth());
+    svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (d) => x(d[xKey]) + (x.bandwidth() - bw) / 2).attr('width', bw)
+      .attr('y', (d) => y(d[yKey])).attr('height', (d) => y(0) - y(d[yKey])).attr('rx', 4)
+      .attr('fill', (d) => (d.period === 'past' || d.kind === 'past' ? 'var(--cds-chart-muted)' : dash.colors[0]))
+      .on('mousemove', (event, d) => { if (!opts.tip) return; tip.replaceChildren(...opts.tip(d)); tip.hidden = false; const [mx, my] = d3.pointer(event, box); tip.style.left = Math.max(0, Math.min(mx + 12, box.clientWidth - tip.offsetWidth)) + 'px'; tip.style.top = (my + 12) + 'px'; })
+      .on('mouseleave', () => { tip.hidden = true; });
+    svg.append('g').selectAll('text').data(data).join('text').attr('class', 'val').attr('x', (d) => x(d[xKey]) + x.bandwidth() / 2).attr('y', (d) => y(d[yKey]) - 5).attr('text-anchor', 'middle').text((d) => opts.fmt(d[yKey]));
+    const lab = data.filter(opts.tickFilter(W));
+    svg.append('g').selectAll('text').data(lab).join('text').attr('x', (d) => x(d[xKey]) + x.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text((d) => opts.label(d, W));
+    if (opts.after) opts.after(svg, x, y, W, H, m);
+    box.replaceChildren(svg.node(), tip);
+  };
+
+  dash.onData(() => {
+    const k = dash.data('kpis'); const row = k.status === 'ok' ? k.data[0] : null;
+    document.querySelectorAll('[data-source=kpis]').forEach((m) => {
+      if (!row) { m.textContent = '—'; return; }
+      m.classList.remove('dash-skeleton');
+      const v = row[m.dataset.field]; m.textContent = typeof v === 'number' && (!Number.isInteger(v) || m.dataset.field === 'sg_any_mean') ? v.toFixed(1) : String(v);
+    });
+    if (row) {
+      const b = (field, v) => { const e = el('b', null, v); e.dataset.source = 'kpis'; e.dataset.field = field; return e; };
+      document.getElementById('takeaway').replaceChildren(
+        document.createTextNode('The draft plans '), b('planned', String(row.planned)), document.createTextNode(' stock assessments and '), b('mse_tasks', String(row.mse_tasks)),
+        document.createTextNode(' MSE tasks in 2027–2032. That is '), b('prop_sg_mean', row.prop_sg_mean.toFixed(1)), document.createTextNode(' Species Group assessments a year, against '),
+        b('sg_2017', row.sg_2017.toFixed(1)), document.createTextNode(' in 2017–2026; with MSE work, '), b('sg_any_mean', row.sg_any_mean.toFixed(1)), document.createTextNode(' Species Groups a year are busy. Stocks would wait '), b('mean_gap', row.mean_gap.toFixed(1)),
+        document.createTextNode(' years on average between assessments. '),
+        ...(row.after_tac ? [b('after_tac', String(row.after_tac)), document.createTextNode((row.after_tac === 1 ? ' assessment comes' : ' assessments come') + ' after the TAC period ends, and ')] : []),
+        b('no_plan', String(row.no_plan)), document.createTextNode(' stocks have no assessment planned.'));
+      document.getElementById('sub-mse').textContent = row.mse_adopt + ' MP adoption · ' + row.mse_rev + ' MP reviews · ' + row.mse_iter + ' MP runs · ' + row.mse_om + ' OM reconditioning; plus ' + row.status_checks + ' status checks';
+      document.getElementById('sub-any').textContent = 'against ' + row.prop_sg_mean.toFixed(1) + ' with assessments alone';
+      document.getElementById('sub-sg').textContent = row.sg_2017.toFixed(1) + ' in 2017–2026; ' + row.sg_2020.toFixed(1) + ' since 2020';
+      document.getElementById('sub-planned').textContent = [row.full + ' full', row.status_checks + ' status checks', row.updates ? row.updates + ' updates' : null].filter(Boolean).join(' · ');
+      document.getElementById('sub-gap').textContent = 'mean, ' + row.n_gap + ' stocks; ' + row.int_2017.toFixed(1) + ' in 2017–2026';
+    }
+
+    const en = dash.data('entries'), st = dash.data('stocks');
+    const py = dash.data('per_year');
+    const board = document.getElementById('board');
+    if (en.status === 'ok' && st.status === 'ok') {
+      const S = Object.fromEntries(st.data.map((s) => [s.stock, s]));
+      const lastPast = (s, yr) => { const ys = en.data.filter((e) => e.stock === s && e.kind === 'assessment' && e.year < yr).map((e) => e.year); return ys.length ? Math.max(...ys) : null; };
+      board.replaceChildren(...d3.range(2027, 2033).map((yr) => {
+        const colEl = el('div', 'yr');
+        const ass = en.data.filter((e) => e.year === yr && e.kind === 'assessment').sort((a, b) => ((b.code === 'MSE stck') - (a.code === 'MSE stck')) || (GROUPS.indexOf(a.species_group) - GROUPS.indexOf(b.species_group)));
+        const oth = en.data.filter((e) => e.year === yr && e.kind !== 'assessment');
+        const hd = el('div', 'yr-h'); const nsg = py.status === 'ok' ? py.data.find((d) => d.year === yr).species_groups : '';
+        hd.append(el('span', 'y', String(yr)), el('span', 'n', ass.length + (ass.length === 1 ? ' stock · ' : ' stocks · ') + nsg + (nsg === 1 ? ' Species Group' : ' Species Groups')));
+        const asW = el('div', 'yr-sec'), mseW = el('div', 'yr-sec yr-mse');
+        colEl.append(hd, asW, mseW);
+        ass.forEach((e) => {
+          const c = el('div', 'ucard');
+          c.style.setProperty('--c', col(e.code));
+          const u = el('span', 'u'); u.append(el('span', null, e.stock), el('span', 'diamond', e.rec_defined ? '◆' : ''));
+          const lp = lastPast(e.stock, yr);
+          c.append(u, el('span', 't', S[e.stock].name), el('span', 'g', TYPE[e.code][0] + (e.conditional ? '*' : '') + ' · ' + (lp ? (yr - lp) + ' y since ' + lp : 'first')));
+          asW.append(c);
+        });
+        const mse = oth.filter((e) => e.kind === 'mse'), other = oth.filter((e) => e.kind !== 'mse');
+        if (mse.length) {
+          mseW.append(el('div', 'subh', 'MSE tasks'));
+          const cs = {}; mse.forEach((e) => { (cs[e.stock] = cs[e.stock] || []).push(e.code); });
+          const g = {}; mse.forEach((e) => { const key = e.stock.replace(/-[EWNS]$/, '') + '|' + cs[e.stock].join(','); (g[key] = g[key] || []).push(e); });
+          Object.values(g).forEach((list) => {
+            const names = [...new Set(list.map((x) => x.stock))].join('/');
+            const codes = [...new Set(list.map((x) => TYPE[x.code][0] + (x.conditional ? '*' : '')))].join(' + ');
+            const m = el('div', 'mcard'); m.style.setProperty('--c', col('MP iter'));
+            const u = el('span', 'u'); u.append(el('span', null, names), el('span', 'diamond', list.some((x) => x.rec_defined) ? '◆' : ''));
+            m.append(u, el('span', 't', codes)); mseW.append(m);
+          });
+        }
+        if (other.length) {
+          asW.append(el('div', 'subh', 'Other work'));
+          other.forEach((e) => asW.append(el('span', 'task', e.stock + ' · ' + TYPE[e.code][0])));
+        }
+        return colEl;
+      }));
+    } else board.replaceChildren();
+
+    if (py.status === 'ok') barChart(bars, py.data, 'year', 'species_groups', {
+      H: 260, pad: 0.28, min: 4, step: 1, maxw: 30, fmt: (v) => v,
+      tip: (d) => [el('div', 't', d.year + (d.period === 'past' ? ' · past' : ' · proposed')), el('div', null, d.species_groups + ' Species Groups: ' + (d.groups || '—')), el('div', null, d.stock_assessments + ' stock assessments; ' + d.mse_tasks + ' MSE tasks')],
+      tickFilter: (W) => (d) => (W < 560 ? d.year % 5 === 0 || d.year === 2027 || d.year === 2032 : W < 1000 ? d.year % 2 === 0 || d.year === 2027 : true),
+      label: (d) => d.year,
+      after: (svg, x, y, W, H, m) => { const x0 = x(2027) - (x.step() - x.bandwidth()) / 2; svg.insert('rect', ':first-child').attr('x', x0).attr('y', m.t - 14).attr('width', W - m.r - x0).attr('height', H - m.b - m.t + 14).attr('fill', 'var(--cds-chart-grid)').attr('opacity', 0.35); svg.append('text').attr('x', x0 + 6).attr('y', m.t - 4).text('Proposed'); },
+    }); else bars.replaceChildren();
+
+    const iv = dash.data('intervals');
+    if (iv.status === 'ok') barChart(ic, iv.data, 'period', 'mean', {
+      H: 220, pad: 0.35, min: 6, step: 2, maxw: 56, fmt: (v) => v.toFixed(1) + ' y', tip: null,
+      tickFilter: () => () => true, label: (d, W) => (W < 480 ? d.period.replace('Proposal ', 'Prop. ') : d.period + ' (n=' + d.n + ')'),
+    }); else ic.replaceChildren();
+
+    const head = document.getElementById('m-head'), body = document.getElementById('m-body'), foot = document.getElementById('m-count');
+    const cls = (yr) => (yr >= 2027 ? 'fut' : '') + (yr === 2027 ? ' first-fut' : '');
+    head.replaceChildren(el('th', null, 'Stock'), ...YEARS.map((yr) => el('th', cls(yr), String(yr))));
+    if (en.status === 'ok' && st.status === 'ok') {
+      const rows = [];
+      GROUPS.forEach((g) => {
+        const list = st.data.filter((s) => s.species_group === g).sort((a, b) => a.order - b.order); if (!list.length) return;
+        const gr = el('tr', 'grp'); const gth = el('th', null, g); gth.colSpan = YEARS.length + 1; gr.append(gth); rows.push(gr);
+        list.forEach((s) => {
+          const tr = el('tr'); const th = el('th', null, s.stock); th.append(el('span', 'lbl', s.name)); tr.append(th);
+          YEARS.forEach((yr) => {
+            const td = el('td', cls(yr));
+            en.data.filter((e) => e.stock === s.stock && e.year === yr).forEach((e) => {
+              const t = TYPE[e.code]; const kind = yr <= 2026 ? (e.kind === 'mse' ? 'task' : 'past') : (t[1] == null ? 'task' : 'plan');
+              const c = el('span', 'cc ' + kind + (e.rec_defined ? ' rec' : ''), t[2]); if (kind === 'plan') c.style.setProperty('--c', col(e.code)); c.title = yr + ' · ' + t[0]; td.append(c);
+            });
+            tr.append(td);
+          });
+          rows.push(tr);
+        });
+      });
+      body.replaceChildren(...rows);
+      foot.replaceChildren(el('th', null, 'Species Groups'), ...YEARS.map((yr) => { const td = el('td', cls(yr)); if (py.status === 'ok') { const s = el('span', null, String(py.data.find((d) => d.year === yr).species_groups)); s.dataset.source = 'per_year'; s.dataset.field = 'species_groups'; s.dataset.where = 'year=' + yr; td.append(s); } return td; }));
+    } else { body.replaceChildren(); foot.replaceChildren(); }
+
+    const ms = dash.data('mse'), mh = document.getElementById('mse-head'), mb = document.getElementById('mse-body'), mf = document.getElementById('mse-foot');
+    const PYR = d3.range(2027, 2033);
+    mh.replaceChildren(...['Stock', 'MP / ECP', 'Status'].map((t) => el('th', null, t)), ...PYR.map((y) => el('th', null, String(y))));
+    if (ms.status === 'ok' && en.status === 'ok') {
+      mb.replaceChildren(...ms.data.map((m) => {
+        const tr = el('tr'); const td0 = el('td', 'k', m.stock); td0.append(el('div', 'cond', m.name));
+        tr.append(td0, el('td', 'mp', m.mp_measure + (m.ecp && m.ecp !== '—' ? ' / ' + m.ecp : '')), el('td', null, m.status));
+        PYR.forEach((y) => {
+          const td = el('td', 'y');
+          const items = en.data.filter((e) => e.stock === m.stock && e.year === y && e.kind !== 'other');
+          const isMse = (e) => e.kind === 'mse' || e.code === 'MSE stck';
+          const mseItems = items.filter(isMse), otherItems = items.filter((e) => !isMse(e));
+          const chip = (e) => {
+          const m_ = isMse(e);
+          const c = el('span', 'chip' + (m_ ? '' : ' other'), TYPE[e.code][0].replace(' (MP)', '') + (e.conditional ? '*' : '') + (e.rec_defined ? ' ◆' : ''));
+            if (m_) c.style.setProperty('--c', col(e.code));
+                return c;
+          };
+          mseItems.forEach((e) => td.append(chip(e)));
+          if (mseItems.length && otherItems.length) td.append(el('hr', 'mse-sep'));
+          otherItems.forEach((e) => td.append(chip(e)));
+          tr.append(td);
+        });
+        return tr;
+      }));
+      const pyd = py.status === 'ok' ? py.data : [];
+      const fr = (label, f) => { const tr = el('tr'); const th = el('th', null, label); th.colSpan = 3; tr.append(th, ...PYR.map((y) => el('td', null, String(f(y) ?? '')))); return tr; };
+      mf.replaceChildren(
+        fr('MSE tasks', (y) => en.data.filter((e) => e.year === y && e.kind === 'mse').length),
+        fr('Status checks under an MP', (y) => en.data.filter((e) => e.year === y && e.code === 'MSE stck').length),
+        fr('Species Group assessments', (y) => (pyd.find((d) => d.year === y) || {}).species_groups),
+        fr('Species Groups with assessment or MSE work', (y) => (pyd.find((d) => d.year === y) || {}).sg_any));
+    } else { mb.replaceChildren(); mf.replaceChildren(); }
+
+    const rt = dash.data('rec_table'), rb = document.getElementById('rec-body');
+    if (rt.status === 'ok') {
+      const pillCls = (t) => (t === 'No plan yet' ? 'bad' : t === 'Depends on TAC decision' || t === 'After the TAC period' || t === 'To be confirmed with the Commission' ? 'warn' : t === 'Recommendation' || t === '2026 Commission' ? 'ok' : '');
+      rb.replaceChildren(...rt.data.map((r) => {
+        const tr = el('tr');
+        tr.append(el('td', 'k', r.stock), el('td', null, r.recommendation), el('td', null, r.tac_period), el('td', 'num', r.limit_t == null ? '—' : d3.format(',')(r.limit_t)), el('td', null, r.next_tac_revision), el('td', null, r.mse_measure), el('td', null, r.planned));
+        const tdp = el('td'); tdp.append(el('span', 'pill ' + pillCls(r.timing), r.timing)); tr.append(tdp, el('td', null, r.basis));
+        return tr;
+      }));
+    } else rb.replaceChildren();
+
+    const is = dash.data('issues'), ol = document.getElementById('issue-list');
+    ol.replaceChildren(...(is.status === 'ok' ? is.data.map((r) => el('li', null, r.issue)) : []));
+  });
+})();
+</script>
+
+<p class="sc-foot">{{FOOTER}}</p>
+</div></body></html>

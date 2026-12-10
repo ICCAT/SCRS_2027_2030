@@ -1,0 +1,202 @@
+[
+ {
+  "stock": "YFT",
+  "recommendation": "Rec. 24-01",
+  "tac_period": "2025-2027",
+  "limit_t": 110000.0,
+  "next_tac_revision": "2027",
+  "mse_measure": "Res. 24-02"
+ },
+ {
+  "stock": "BET",
+  "recommendation": "PA1-525A",
+  "tac_period": 2027.0,
+  "limit_t": 85000.0,
+  "next_tac_revision": "2027",
+  "mse_measure": null
+ },
+ {
+  "stock": "SKJ-E",
+  "recommendation": null,
+  "tac_period": null,
+  "limit_t": null,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "SKJ-W",
+  "recommendation": "Rec. 25-02",
+  "tac_period": "2026-2028",
+  "limit_t": 30844.0,
+  "next_tac_revision": "2028",
+  "mse_measure": "Rec. 25-02 / PA4-510"
+ },
+ {
+  "stock": "ALB-N",
+  "recommendation": "PA2-612B rev1",
+  "tac_period": "2024-2026",
+  "limit_t": 50000.0,
+  "next_tac_revision": "2029",
+  "mse_measure": "Rec. 21-04 / Rec. 23-05"
+ },
+ {
+  "stock": "ALB-S",
+  "recommendation": "PA3-702B rev1",
+  "tac_period": "2027 until MP adoption",
+  "limit_t": 24333.0,
+  "next_tac_revision": "MP adoption",
+  "mse_measure": "Res. 24-09"
+ },
+ {
+  "stock": "ALB-MED",
+  "recommendation": "PA2-625",
+  "tac_period": "2027-2028",
+  "limit_t": 2500.0,
+  "next_tac_revision": "In 2028, or in any subsequent year",
+  "mse_measure": null
+ },
+ {
+  "stock": "BFT-E",
+  "recommendation": "Rec. 25-04",
+  "tac_period": "2026-2028",
+  "limit_t": 48403.0,
+  "next_tac_revision": "2028",
+  "mse_measure": "Rec. 22-09 / Rec. 23-07"
+ },
+ {
+  "stock": "BFT-W",
+  "recommendation": "Rec. 25-05",
+  "tac_period": "2026-2028",
+  "limit_t": 3081.6,
+  "next_tac_revision": "2028",
+  "mse_measure": "Rec. 22-09 / Rec. 23-07"
+ },
+ {
+  "stock": "BUM",
+  "recommendation": "PA4-808C",
+  "tac_period": "2020-",
+  "limit_t": 1670.0,
+  "next_tac_revision": "2030",
+  "mse_measure": null
+ },
+ {
+  "stock": "WHM",
+  "recommendation": "PA4-808C",
+  "tac_period": "2020-",
+  "limit_t": 355.0,
+  "next_tac_revision": "2031",
+  "mse_measure": null
+ },
+ {
+  "stock": "SFA-E",
+  "recommendation": "Rec. 16-11",
+  "tac_period": "2024-",
+  "limit_t": 1566.0,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "SFA-W",
+  "recommendation": "Rec. 16-11",
+  "tac_period": "2024-",
+  "limit_t": 1080.0,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "SWO-N",
+  "recommendation": "Rec. 25-10",
+  "tac_period": "2025-2027",
+  "limit_t": 14769.0,
+  "next_tac_revision": "2027",
+  "mse_measure": "Rec. 24-10 / Rec. 25-10"
+ },
+ {
+  "stock": "SWO-S",
+  "recommendation": "PA4-813C",
+  "tac_period": "2027-2030",
+  "limit_t": 12500.0,
+  "next_tac_revision": "2030",
+  "mse_measure": null
+ },
+ {
+  "stock": "SWO-MED",
+  "recommendation": "PA4-823",
+  "tac_period": "2026-",
+  "limit_t": 9015.81,
+  "next_tac_revision": "at next assessment",
+  "mse_measure": null
+ },
+ {
+  "stock": "SMT",
+  "recommendation": null,
+  "tac_period": null,
+  "limit_t": null,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "BSH-N",
+  "recommendation": "Rec. 23-10",
+  "tac_period": "2024-",
+  "limit_t": 30000.0,
+  "next_tac_revision": "at next assessment",
+  "mse_measure": null
+ },
+ {
+  "stock": "BSH-S",
+  "recommendation": "Rec. 23-11",
+  "tac_period": "2024-",
+  "limit_t": 27711.0,
+  "next_tac_revision": "at next assessment",
+  "mse_measure": null
+ },
+ {
+  "stock": "BSH-MED",
+  "recommendation": null,
+  "tac_period": null,
+  "limit_t": null,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "SMA-N",
+  "recommendation": "Rec. 21-09",
+  "tac_period": null,
+  "limit_t": 250.0,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "SMA-S",
+  "recommendation": "Rec. 25-08",
+  "tac_period": null,
+  "limit_t": 1295.0,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "POR-NW",
+  "recommendation": null,
+  "tac_period": null,
+  "limit_t": null,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "POR-NE",
+  "recommendation": null,
+  "tac_period": null,
+  "limit_t": null,
+  "next_tac_revision": null,
+  "mse_measure": null
+ },
+ {
+  "stock": "POR-S",
+  "recommendation": null,
+  "tac_period": null,
+  "limit_t": null,
+  "next_tac_revision": null,
+  "mse_measure": null
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "stock": "YFT",
+  "name": "Yellowfin tuna",
+  "species_group": "Tropical tunas",
+  "order": 0,
+  "timing": "SCRS proposal",
+  "basis": "Rec. 24-01: TAC of 110,000 t from 2025 until changed; para 20: the Commission shall adopt additional measures at its 2027 Annual Meeting, based on the assessment and SCRS advice. Assessment in 2029. YFT and BET are not assessed in the same year (same modellers); timing also depends on the multi-stock tropical tuna MSE."
+ },
+ {
+  "stock": "BET",
+  "name": "Bigeye tuna",
+  "species_group": "Tropical tunas",
+  "order": 1,
+  "timing": "Depends on TAC decision",
+  "basis": "2026 Commission (PA1-525A): TAC of 85,000 t for 2027 (73,011 t for 2025-2027 in Rec. 24-01); next TAC revision in 2027. Assessment in 2030 if the Commission adopts a TAC for 2028-2030. Linked to the multi-stock tropical tuna MSE."
+ },
+ {
+  "stock": "SKJ-E",
+  "name": "Eastern skipjack",
+  "species_group": "Tropical tunas",
+  "order": 2,
+  "timing": "2027 meeting calendar",
+  "basis": "No catch limit. Assessment in 2027 (proposed 2027 meeting calendar)."
+ },
+ {
+  "stock": "SKJ-W",
+  "name": "Western skipjack",
+  "species_group": "Tropical tunas",
+  "order": 3,
+  "timing": "Recommendation",
+  "basis": "MP in Rec. 25-02 (ECP recorded as PA4-510). TAC of 30,844 t for 2026-2028. Rec. 25-02 Annex 3: MP run in 2028; status check, MP review and MP run in 2031. Update in 2025."
+ },
+ {
+  "stock": "ALB-N",
+  "name": "Northern albacore",
+  "species_group": "Albacore",
+  "order": 4,
+  "timing": "Recommendation",
+  "basis": "MP in Rec. 21-04 / Rec. 23-05; Annex 1 para 2: assessment every three years under the MP specifications (2023, 2026, 2029, 2032). 2026 Commission (PA2-612B rev1): TAC of 50,000 t, next TAC revision in 2029. MP review and MP run in 2026; MP run and status check in 2029 (MSE Roadmap, PLE-107A). The schedule lists no 2032 status check."
+ },
+ {
+  "stock": "ALB-S",
+  "name": "Southern albacore",
+  "species_group": "Albacore",
+  "order": 5,
+  "timing": "2026 Commission",
+  "basis": "2026 Commission (PA3-702B rev1): TAC of 24,333 t from 2027 until an MP is adopted. MP adoption planned in 2027, then MP run in 2030 and status check in 2031, if the MP is adopted (PA3-702A / PA3-703A)."
+ },
+ {
+  "stock": "ALB-MED",
+  "name": "Mediterranean albacore",
+  "species_group": "Albacore",
+  "order": 6,
+  "timing": "2026 Commission",
+  "basis": "2026 Commission (PA2-625): TAC of 2,500 t for 2027-2028; updated assessment 'in 2028, or in any subsequent year'. Larval index reviewed in 2027. Assessment in 2028."
+ },
+ {
+  "stock": "BFT-E",
+  "name": "Eastern Atlantic and Mediterranean bluefin tuna",
+  "species_group": "Bluefin tuna",
+  "order": 7,
+  "timing": "Recommendation",
+  "basis": "MP in Rec. 22-09, ECP in Rec. 23-07; TAC of 48,403 t for 2026-2028 (Rec. 25-04). Rec. 23-07 Annex 3 (plan 2022-2028): MP review and MP run in 2028, MP run in 2031; status check in 2032 if a similar plan is adopted. The Commission may request an assessment around 2028."
+ },
+ {
+  "stock": "BFT-W",
+  "name": "Western Atlantic bluefin tuna",
+  "species_group": "Bluefin tuna",
+  "order": 8,
+  "timing": "Recommendation",
+  "basis": "Same MSE plan as BFT-E (Rec. 22-09, Rec. 23-07); TAC of 3,081.6 t for 2026-2028 (Rec. 25-05)."
+ },
+ {
+  "stock": "BUM",
+  "name": "Blue marlin",
+  "species_group": "Billfish",
+  "order": 9,
+  "timing": "2026 Commission",
+  "basis": "Rec. 19-05 catch limit (1,670 t). 2026 Commission (PA4-808C) requested an assessment in 2030."
+ },
+ {
+  "stock": "WHM",
+  "name": "White marlin",
+  "species_group": "Billfish",
+  "order": 10,
+  "timing": "2026 Commission",
+  "basis": "Rec. 19-05 catch limit (355 t). 2026 Commission (PA4-808C) requested an assessment in 2031."
+ },
+ {
+  "stock": "SFA-E",
+  "name": "Eastern sailfish",
+  "species_group": "Billfish",
+  "order": 11,
+  "timing": "SCRS proposal",
+  "basis": "Rec. 16-11: catches limited to 67% of MSY (1,566 t). Assessment in 2028."
+ },
+ {
+  "stock": "SFA-W",
+  "name": "Western sailfish",
+  "species_group": "Billfish",
+  "order": 12,
+  "timing": "SCRS proposal",
+  "basis": "Rec. 16-11: catches limited to 67% of MSY (1,080 t). Assessment in 2028."
+ },
+ {
+  "stock": "SWO-N",
+  "name": "North Atlantic swordfish",
+  "species_group": "Swordfish",
+  "order": 13,
+  "timing": "Recommendation",
+  "basis": "MP in Rec. 24-10, ECP in Rec. 25-10; TAC of 14,769 t for 2025-2027 (Rec. 25-10). Annex 3: MP run in 2027, status check in 2029, MP review and MP run in 2030. Update in 2024."
+ },
+ {
+  "stock": "SWO-S",
+  "name": "South Atlantic swordfish",
+  "species_group": "Swordfish",
+  "order": 14,
+  "timing": "2026 Commission",
+  "basis": "2026 Commission (PA4-813C): TAC of 12,500 t for 2027-2030, next TAC revision in 2030. Assessment in 2030, so that advice is ready for the next TAC."
+ },
+ {
+  "stock": "SWO-MED",
+  "name": "Mediterranean swordfish",
+  "species_group": "Swordfish",
+  "order": 15,
+  "timing": "SCRS proposal",
+  "basis": "Rec. 24-11; the 2026 Commission (PA4-823) set no assessment year. Stock status red in the 2026 assessment (yellow in 2020). Assessment in 2029."
+ },
+ {
+  "stock": "SMT",
+  "name": "Small tunas (priority species)",
+  "species_group": "Small tunas",
+  "order": 16,
+  "timing": "SCRS proposal",
+  "basis": "No Recommendation. A list of priority species per year is needed; start with one stock."
+ },
+ {
+  "stock": "BSH-N",
+  "name": "North Atlantic blue shark",
+  "species_group": "Sharks",
+  "order": 17,
+  "timing": "SCRS proposal",
+  "basis": "Rec. 23-10: TAC of 30,000 t, revised at the next assessment. 2027: data update (up to 2025) to recondition the blue shark MSE operating models, counted as an MSE task. Next assessment in 2032, nine years after 2023 (2031 also suggested; an adopted MP would move it to the MSE Roadmap)."
+ },
+ {
+  "stock": "BSH-S",
+  "name": "South Atlantic blue shark",
+  "species_group": "Sharks",
+  "order": 18,
+  "timing": "SCRS proposal",
+  "basis": "Rec. 23-11: TAC of 27,711 t, revised at the next assessment. Same plan as BSH-N."
+ },
+ {
+  "stock": "BSH-MED",
+  "name": "Mediterranean blue shark",
+  "species_group": "Sharks",
+  "order": 19,
+  "timing": "No plan yet",
+  "basis": "No previous assessment. Data review in 2027 to decide on a possible assessment; none scheduled."
+ },
+ {
+  "stock": "SMA-N",
+  "name": "North Atlantic shortfin mako",
+  "species_group": "Sharks",
+  "order": 20,
+  "timing": "Conflicts with Recommendation",
+  "basis": "Rec. 21-09 para 23: benchmark by 2024, further assessments by 2029 and 2034. Last assessment 2026; proposed 2031 does not meet 'by 2029'."
+ },
+ {
+  "stock": "SMA-S",
+  "name": "South Atlantic shortfin mako",
+  "species_group": "Sharks",
+  "order": 21,
+  "timing": "Conflicts with Recommendation",
+  "basis": "Rec. 22-11 para 23: benchmark by 2024, further assessments by 2030 and 2035 (current limit of 1,295 t in Rec. 25-08). Last assessment 2025; proposed 2031 does not meet 'by 2030'."
+ },
+ {
+  "stock": "POR-NW",
+  "name": "Northwest Atlantic porbeagle",
+  "species_group": "Sharks",
+  "order": 22,
+  "timing": "No plan yet",
+  "basis": "No ICCAT Recommendation. Catch-only assessment in 2020. Possible joint assessment with NAFO (2028 suggested). Not scheduled."
+ },
+ {
+  "stock": "POR-NE",
+  "name": "Northeast Atlantic porbeagle",
+  "species_group": "Sharks",
+  "order": 23,
+  "timing": "SCRS proposal",
+  "basis": "No ICCAT Recommendation. ICES update in 2026; possible joint ICCAT-ICES benchmark around 2029."
+ },
+ {
+  "stock": "POR-S",
+  "name": "Southern porbeagle",
+  "species_group": "Sharks",
+  "order": 24,
+  "timing": "No plan yet",
+  "basis": "No ICCAT Recommendation. Stock mixing problem; ICCAT needs a strategy for this stock. Not scheduled."
+ }
+]

@@ -1,0 +1,15 @@
+raw_code,code,description,kind
+a1,SA,Full stock assessment (benchmark),assessment
+a2,SA upd,"Simple update: catch, size and index data added to the previous assessment models",assessment
+a2: projection,SA upd,"Simple update: catch, size and index data added to the previous assessment models",assessment
+SC,MSE stck,Status check under an adopted management procedure (MP),assessment
+a4,SA DL,Data-limited assessment,assessment
+SA,SA,Full stock assessment (benchmark),assessment
+SA upd,SA upd,"Simple update: catch, size and index data added to the previous assessment models",assessment
+MSE stck,MSE stck,Status check under an adopted management procedure (MP),assessment
+MSE rec,MP rev,MP review: reconditioning of the operating models (OMs) and review of the MP,mse
+MP rev,MP rev,MP review: reconditioning of the operating models (OMs) and review of the MP,mse
+MP iter,MP iter,MP run (iteration) to calculate the TAC,mse
+MP adoption,MP adoption,"Adoption of a management procedure by the Commission, on SCRS advice",mse
+data review,data review,Data review before a planned or possible assessment,other
+OM rec,OM rec,Data update to recondition the operating models of an MSE in development (blue shark),mse

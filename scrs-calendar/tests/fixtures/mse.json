@@ -1,0 +1,92 @@
+[
+ {
+  "stock": "SKJ-W",
+  "name": "Western skipjack",
+  "species_group": "Tropical tunas",
+  "mp_measure": "Rec. 25-02",
+  "ecp": "PA4-510 (as recorded)",
+  "status": "MP adopted",
+  "work": "MP run 2028; status check, MP review and MP run 2031"
+ },
+ {
+  "stock": "ALB-N",
+  "name": "Northern albacore",
+  "species_group": "Albacore",
+  "mp_measure": "Rec. 21-04 / Rec. 23-05",
+  "ecp": "—",
+  "status": "MP adopted",
+  "work": "MP run and status check 2029 (MP review and MP run done in 2026)"
+ },
+ {
+  "stock": "ALB-S",
+  "name": "Southern albacore",
+  "species_group": "Albacore",
+  "mp_measure": "Planned (PA3-703A)",
+  "ecp": "—",
+  "status": "MP adoption planned in 2027",
+  "work": "MP adoption 2027; MP run 2030 and status check 2031, if the MP is adopted"
+ },
+ {
+  "stock": "BFT-E",
+  "name": "Eastern Atlantic and Mediterranean bluefin tuna",
+  "species_group": "Bluefin tuna",
+  "mp_measure": "Rec. 22-09",
+  "ecp": "Rec. 23-07",
+  "status": "MP adopted",
+  "work": "MP review and MP run 2028; MP run 2031; status check 2032"
+ },
+ {
+  "stock": "BFT-W",
+  "name": "Western Atlantic bluefin tuna",
+  "species_group": "Bluefin tuna",
+  "mp_measure": "Rec. 22-09",
+  "ecp": "Rec. 23-07",
+  "status": "MP adopted",
+  "work": "MP review and MP run 2028; MP run 2031; status check 2032"
+ },
+ {
+  "stock": "SWO-N",
+  "name": "North Atlantic swordfish",
+  "species_group": "Swordfish",
+  "mp_measure": "Rec. 24-10",
+  "ecp": "Rec. 25-10",
+  "status": "MP adopted",
+  "work": "MP run 2027; status check 2029; MP review and MP run 2030"
+ },
+ {
+  "stock": "BSH-N",
+  "name": "North Atlantic blue shark",
+  "species_group": "Sharks",
+  "mp_measure": "—",
+  "ecp": "—",
+  "status": "MSE in development",
+  "work": "OM reconditioning (data update) 2027; full assessment 2032; an adopted MP would set later years"
+ },
+ {
+  "stock": "BSH-S",
+  "name": "South Atlantic blue shark",
+  "species_group": "Sharks",
+  "mp_measure": "—",
+  "ecp": "—",
+  "status": "MSE in development",
+  "work": "OM reconditioning (data update) 2027; full assessment 2032; an adopted MP would set later years"
+ },
+ {
+  "stock": "YFT",
+  "name": "Yellowfin tuna",
+  "species_group": "Tropical tunas",
+  "mp_measure": "—",
+  "ecp": "—",
+  "status": "Multi-stock tropical tuna MSE in development",
+  "work": "No MSE task scheduled; assessment timing depends on its progress"
+ },
+ {
+  "stock": "BET",
+  "name": "Bigeye tuna",
+  "species_group": "Tropical tunas",
+  "mp_measure": "—",
+  "ecp": "—",
+  "status": "Multi-stock tropical tuna MSE in development",
+  "work": "No MSE task scheduled; assessment timing depends on its progress"
+ }
+]

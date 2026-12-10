@@ -1,0 +1,1523 @@
+[
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2000,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2003,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2008,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2011,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2016,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2019,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2024,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "YFT",
+  "species_group": "Tropical tunas",
+  "year": 2029,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2002,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2004,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2007,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2010,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2015,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2018,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2021,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2025,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BET",
+  "species_group": "Tropical tunas",
+  "year": 2030,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-E",
+  "species_group": "Tropical tunas",
+  "year": 2008,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-E",
+  "species_group": "Tropical tunas",
+  "year": 2014,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-E",
+  "species_group": "Tropical tunas",
+  "year": 2022,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-E",
+  "species_group": "Tropical tunas",
+  "year": 2027,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2008,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2014,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2022,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2025,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2028,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2031,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2031,
+  "code": "MP rev",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SKJ-W",
+  "species_group": "Tropical tunas",
+  "year": 2031,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2000,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2003,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2007,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2013,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2016,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2020,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2023,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2026,
+  "code": "MP rev",
+  "kind": "mse",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2026,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2029,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-N",
+  "species_group": "Albacore",
+  "year": 2029,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2000,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2003,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2007,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2011,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2013,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2016,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2020,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2026,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2027,
+  "code": "MP adoption",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": true
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2030,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": true
+ },
+ {
+  "stock": "ALB-S",
+  "species_group": "Albacore",
+  "year": 2031,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": true,
+  "conditional": true
+ },
+ {
+  "stock": "ALB-MED",
+  "species_group": "Albacore",
+  "year": 2011,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-MED",
+  "species_group": "Albacore",
+  "year": 2016,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-MED",
+  "species_group": "Albacore",
+  "year": 2021,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-MED",
+  "species_group": "Albacore",
+  "year": 2024,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "ALB-MED",
+  "species_group": "Albacore",
+  "year": 2028,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2002,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2006,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2008,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2010,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2012,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2014,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2017,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2022,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2025,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2026,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2028,
+  "code": "MP rev",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2028,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2031,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-E",
+  "species_group": "Bluefin tuna",
+  "year": 2032,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2000,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2002,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2006,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2008,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2010,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2012,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2014,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2017,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2021,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2025,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2026,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2028,
+  "code": "MP rev",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2028,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2031,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "BFT-W",
+  "species_group": "Bluefin tuna",
+  "year": 2032,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BUM",
+  "species_group": "Billfish",
+  "year": 2001,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BUM",
+  "species_group": "Billfish",
+  "year": 2006,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BUM",
+  "species_group": "Billfish",
+  "year": 2011,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BUM",
+  "species_group": "Billfish",
+  "year": 2018,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BUM",
+  "species_group": "Billfish",
+  "year": 2024,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BUM",
+  "species_group": "Billfish",
+  "year": 2030,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "WHM",
+  "species_group": "Billfish",
+  "year": 2002,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "WHM",
+  "species_group": "Billfish",
+  "year": 2006,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "WHM",
+  "species_group": "Billfish",
+  "year": 2012,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "WHM",
+  "species_group": "Billfish",
+  "year": 2019,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "WHM",
+  "species_group": "Billfish",
+  "year": 2025,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "WHM",
+  "species_group": "Billfish",
+  "year": 2031,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-E",
+  "species_group": "Billfish",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-E",
+  "species_group": "Billfish",
+  "year": 2016,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-E",
+  "species_group": "Billfish",
+  "year": 2023,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-E",
+  "species_group": "Billfish",
+  "year": 2028,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-W",
+  "species_group": "Billfish",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-W",
+  "species_group": "Billfish",
+  "year": 2016,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-W",
+  "species_group": "Billfish",
+  "year": 2023,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SFA-W",
+  "species_group": "Billfish",
+  "year": 2028,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2002,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2006,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2013,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2017,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2022,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2024,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2024,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2027,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2029,
+  "code": "MSE stck",
+  "kind": "assessment",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2030,
+  "code": "MP rev",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-N",
+  "species_group": "Swordfish",
+  "year": 2030,
+  "code": "MP iter",
+  "kind": "mse",
+  "rec_defined": true,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2002,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2006,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2013,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2017,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2022,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2026,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-S",
+  "species_group": "Swordfish",
+  "year": 2030,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2003,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2007,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2010,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2014,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2016,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2020,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2026,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SWO-MED",
+  "species_group": "Swordfish",
+  "year": 2029,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMT",
+  "species_group": "Small tunas",
+  "year": 2028,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-N",
+  "species_group": "Sharks",
+  "year": 2004,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-N",
+  "species_group": "Sharks",
+  "year": 2008,
+  "code": "SA DL",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-N",
+  "species_group": "Sharks",
+  "year": 2015,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-N",
+  "species_group": "Sharks",
+  "year": 2023,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-N",
+  "species_group": "Sharks",
+  "year": 2027,
+  "code": "OM rec",
+  "kind": "mse",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-N",
+  "species_group": "Sharks",
+  "year": 2032,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-S",
+  "species_group": "Sharks",
+  "year": 2004,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-S",
+  "species_group": "Sharks",
+  "year": 2008,
+  "code": "SA DL",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-S",
+  "species_group": "Sharks",
+  "year": 2015,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-S",
+  "species_group": "Sharks",
+  "year": 2023,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-S",
+  "species_group": "Sharks",
+  "year": 2027,
+  "code": "OM rec",
+  "kind": "mse",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-S",
+  "species_group": "Sharks",
+  "year": 2032,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "BSH-MED",
+  "species_group": "Sharks",
+  "year": 2027,
+  "code": "data review",
+  "kind": "other",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-N",
+  "species_group": "Sharks",
+  "year": 2004,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-N",
+  "species_group": "Sharks",
+  "year": 2008,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-N",
+  "species_group": "Sharks",
+  "year": 2012,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-N",
+  "species_group": "Sharks",
+  "year": 2017,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-N",
+  "species_group": "Sharks",
+  "year": 2019,
+  "code": "SA upd",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-N",
+  "species_group": "Sharks",
+  "year": 2026,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-N",
+  "species_group": "Sharks",
+  "year": 2031,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-S",
+  "species_group": "Sharks",
+  "year": 2004,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-S",
+  "species_group": "Sharks",
+  "year": 2012,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-S",
+  "species_group": "Sharks",
+  "year": 2017,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-S",
+  "species_group": "Sharks",
+  "year": 2025,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "SMA-S",
+  "species_group": "Sharks",
+  "year": 2031,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-NW",
+  "species_group": "Sharks",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-NW",
+  "species_group": "Sharks",
+  "year": 2020,
+  "code": "SA DL",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-NE",
+  "species_group": "Sharks",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-NE",
+  "species_group": "Sharks",
+  "year": 2020,
+  "code": "SA DL",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-NE",
+  "species_group": "Sharks",
+  "year": 2022,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-NE",
+  "species_group": "Sharks",
+  "year": 2029,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-S",
+  "species_group": "Sharks",
+  "year": 2009,
+  "code": "SA",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ },
+ {
+  "stock": "POR-S",
+  "species_group": "Sharks",
+  "year": 2020,
+  "code": "SA DL",
+  "kind": "assessment",
+  "rec_defined": false,
+  "conditional": false
+ }
+]

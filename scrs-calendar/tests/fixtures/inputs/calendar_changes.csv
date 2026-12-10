@@ -1,0 +1,3 @@
+change_id,date,action,stock,from_year,from_code,to_year,to_code,reason,requested_by,rec_defined
+C001-BSH-N,2026-12-01,recode,BSH-N,2027,SA upd,2027,OM rec,"The 2027 update provides data to recondition the blue shark MSE operating models; counted as an MSE task, not a stock assessment.",L.G. Cardoso,
+C001-BSH-S,2026-12-01,recode,BSH-S,2027,SA upd,2027,OM rec,"The 2027 update provides data to recondition the blue shark MSE operating models; counted as an MSE task, not a stock assessment.",L.G. Cardoso,

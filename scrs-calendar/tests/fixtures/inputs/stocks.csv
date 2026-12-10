@@ -1,0 +1,26 @@
+stock,name,species_group,timing_status,timing_basis
+YFT,Yellowfin tuna,Tropical tunas,SCRS proposal,"Rec. 24-01: TAC of 110,000 t from 2025 until changed; para 20: the Commission shall adopt additional measures at its 2027 Annual Meeting, based on the assessment and SCRS advice. Assessment in 2029. YFT and BET are not assessed in the same year (same modellers); timing also depends on the multi-stock tropical tuna MSE."
+BET,Bigeye tuna,Tropical tunas,Depends on TAC decision,"2026 Commission (PA1-525A): TAC of 85,000 t for 2027 (73,011 t for 2025-2027 in Rec. 24-01); next TAC revision in 2027. Assessment in 2030 if the Commission adopts a TAC for 2028-2030. Linked to the multi-stock tropical tuna MSE."
+SKJ-E,Eastern skipjack,Tropical tunas,2027 meeting calendar,No catch limit. Assessment in 2027 (proposed 2027 meeting calendar).
+SKJ-W,Western skipjack,Tropical tunas,Recommendation,"MP in Rec. 25-02 (ECP recorded as PA4-510). TAC of 30,844 t for 2026-2028. Rec. 25-02 Annex 3: MP run in 2028; status check, MP review and MP run in 2031. Update in 2025."
+ALB-N,Northern albacore,Albacore,Recommendation,"MP in Rec. 21-04 / Rec. 23-05; Annex 1 para 2: assessment every three years under the MP specifications (2023, 2026, 2029, 2032). 2026 Commission (PA2-612B rev1): TAC of 50,000 t, next TAC revision in 2029. MP review and MP run in 2026; MP run and status check in 2029 (MSE Roadmap, PLE-107A). The schedule lists no 2032 status check."
+ALB-S,Southern albacore,Albacore,2026 Commission,"2026 Commission (PA3-702B rev1): TAC of 24,333 t from 2027 until an MP is adopted. MP adoption planned in 2027, then MP run in 2030 and status check in 2031, if the MP is adopted (PA3-702A / PA3-703A)."
+ALB-MED,Mediterranean albacore,Albacore,2026 Commission,"2026 Commission (PA2-625): TAC of 2,500 t for 2027-2028; updated assessment 'in 2028, or in any subsequent year'. Larval index reviewed in 2027. Assessment in 2028."
+BFT-E,Eastern Atlantic and Mediterranean bluefin tuna,Bluefin tuna,Recommendation,"MP in Rec. 22-09, ECP in Rec. 23-07; TAC of 48,403 t for 2026-2028 (Rec. 25-04). Rec. 23-07 Annex 3 (plan 2022-2028): MP review and MP run in 2028, MP run in 2031; status check in 2032 if a similar plan is adopted. The Commission may request an assessment around 2028."
+BFT-W,Western Atlantic bluefin tuna,Bluefin tuna,Recommendation,"Same MSE plan as BFT-E (Rec. 22-09, Rec. 23-07); TAC of 3,081.6 t for 2026-2028 (Rec. 25-05)."
+BUM,Blue marlin,Billfish,2026 Commission,"Rec. 19-05 catch limit (1,670 t). 2026 Commission (PA4-808C) requested an assessment in 2030."
+WHM,White marlin,Billfish,2026 Commission,Rec. 19-05 catch limit (355 t). 2026 Commission (PA4-808C) requested an assessment in 2031.
+SFA-E,Eastern sailfish,Billfish,SCRS proposal,"Rec. 16-11: catches limited to 67% of MSY (1,566 t). Assessment in 2028."
+SFA-W,Western sailfish,Billfish,SCRS proposal,"Rec. 16-11: catches limited to 67% of MSY (1,080 t). Assessment in 2028."
+SWO-N,North Atlantic swordfish,Swordfish,Recommendation,"MP in Rec. 24-10, ECP in Rec. 25-10; TAC of 14,769 t for 2025-2027 (Rec. 25-10). Annex 3: MP run in 2027, status check in 2029, MP review and MP run in 2030. Update in 2024."
+SWO-S,South Atlantic swordfish,Swordfish,2026 Commission,"2026 Commission (PA4-813C): TAC of 12,500 t for 2027-2030, next TAC revision in 2030. Assessment in 2030, so that advice is ready for the next TAC."
+SWO-MED,Mediterranean swordfish,Swordfish,SCRS proposal,Rec. 24-11; the 2026 Commission (PA4-823) set no assessment year. Stock status red in the 2026 assessment (yellow in 2020). Assessment in 2029.
+SMT,Small tunas (priority species),Small tunas,SCRS proposal,No Recommendation. A list of priority species per year is needed; start with one stock.
+BSH-N,North Atlantic blue shark,Sharks,SCRS proposal,"Rec. 23-10: TAC of 30,000 t, revised at the next assessment. 2027: data update (up to 2025) to recondition the blue shark MSE operating models, counted as an MSE task. Next assessment in 2032, nine years after 2023 (2031 also suggested; an adopted MP would move it to the MSE Roadmap)."
+BSH-S,South Atlantic blue shark,Sharks,SCRS proposal,"Rec. 23-11: TAC of 27,711 t, revised at the next assessment. Same plan as BSH-N."
+BSH-MED,Mediterranean blue shark,Sharks,No plan yet,No previous assessment. Data review in 2027 to decide on a possible assessment; none scheduled.
+SMA-N,North Atlantic shortfin mako,Sharks,Conflicts with Recommendation,"Rec. 21-09 para 23: benchmark by 2024, further assessments by 2029 and 2034. Last assessment 2026; proposed 2031 does not meet 'by 2029'."
+SMA-S,South Atlantic shortfin mako,Sharks,Conflicts with Recommendation,"Rec. 22-11 para 23: benchmark by 2024, further assessments by 2030 and 2035 (current limit of 1,295 t in Rec. 25-08). Last assessment 2025; proposed 2031 does not meet 'by 2030'."
+POR-NW,Northwest Atlantic porbeagle,Sharks,No plan yet,No ICCAT Recommendation. Catch-only assessment in 2020. Possible joint assessment with NAFO (2028 suggested). Not scheduled.
+POR-NE,Northeast Atlantic porbeagle,Sharks,SCRS proposal,No ICCAT Recommendation. ICES update in 2026; possible joint ICCAT-ICES benchmark around 2029.
+POR-S,Southern porbeagle,Sharks,No plan yet,No ICCAT Recommendation. Stock mixing problem; ICCAT needs a strategy for this stock. Not scheduled.
