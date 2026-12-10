@@ -19,14 +19,22 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .dash-skeleton{color:transparent;background:var(--cds-chart-grid);border-radius:4px;min-width:2.5rem;display:inline-block}
 .sc-foot{max-width:1280px;margin:28px auto 0;font-size:12px;color:var(--color-fg-muted)}
 @media print{body{background:#fff}.sc-card,.sc-kpi{break-inside:avoid}}
-.page-break{border:0;border-top:2px solid var(--cds-chart-axis);margin:0;width:100%}
-@media print{.page-break{break-after:page;border-top-color:#999}}
+.sc-page{display:flex;flex-direction:column;gap:var(--cds-gap-lg);background:var(--color-bg)}
+.sc-page+.sc-page{margin-top:var(--cds-gap-lg);padding-top:var(--cds-gap-lg)}
+.sc-nav{display:flex;gap:var(--cds-gap-sm);border-bottom:1px solid var(--color-border-line);margin-bottom:var(--cds-gap-lg)}
+.sc-nav button{font:inherit;font-size:var(--cds-font-size-body);color:var(--color-fg-muted);background:none;border:0;border-bottom:2px solid transparent;padding:var(--cds-pad-sm) var(--cds-pad-md);cursor:pointer;margin-bottom:-1px}
+.sc-nav button:hover{color:var(--color-fg)}
+.sc-nav button[aria-selected=true]{color:var(--color-fg);border-bottom-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+@media screen{.sc-page.is-hidden{display:none}.sc-page+.sc-page{margin-top:0;padding-top:0}.sc-pagenum{display:none}}
+@media print{.sc-nav{display:none}.sc-page.is-hidden{display:flex}}
+.sc-pagenum{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);letter-spacing:.04em;text-transform:uppercase;text-align:right;margin:0}
+@media print{.sc-page{break-after:page;break-inside:auto;margin:0;padding:0;border:0}.sc-page:last-child{break-after:auto}}
 
 
 .sc { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-lg); max-width: 1280px; margin-inline: auto; }
 .sc-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
 .sc-eyebrow { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-xs); letter-spacing: .04em; text-transform: uppercase; }
-.sc-take { margin: var(--cds-gap-sm) 0 0; max-width: 80ch; font-size: var(--cds-font-size-body); }
+.sc-take { margin: var(--cds-gap-sm) 0 0; max-width: 160ch; font-size: var(--cds-font-size-body); }
 .sc-take b { font-weight: var(--cds-font-weight-medium); }
 .sc-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: var(--cds-gap-md); }
 .sc-kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
@@ -123,6 +131,12 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 
 
 <div class='sc'>
+<nav class='sc-nav' role='tablist' aria-label='Dashboard pages'>
+  <button type='button' role='tab' data-page='page-1' aria-selected='true'>Page 1 · Overview</button>
+  <button type='button' role='tab' data-page='page-2' aria-selected='false'>Page 2 · Detail information</button>
+</nav>
+<div class='sc-page' id='page-1'>
+  <p class='sc-pagenum'>Page 1 of 2</p>
   <header class='sc-head'>
     <p class='sc-eyebrow'>SCRS · Draft for discussion · 1 December 2026</p>
     <h1 id='top'>Stock assessment calendar 2027–2032</h1>
@@ -170,7 +184,10 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
     <ol class='issues' id='issue-list' data-source='issues' style='margin-top: var(--cds-gap-md);'></ol>
   </section>
 
-  <hr class='page-break'>
+</div>
+
+<div class='sc-page is-hidden' id='page-2'>
+  <p class='sc-pagenum'>Page 2 of 2</p>
 
   <section class='sc-card' id='mse'>
     <h2>MSE and management procedures, 2027–2032</h2>
@@ -201,6 +218,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
       <table class='sc-matrix' id='matrix'><thead><tr id='m-head'></tr></thead><tbody id='m-body'></tbody><tfoot><tr class='count' id='m-count'></tr></tfoot></table>
     </div>
   </section>
+</div>
 
 </div>
 
@@ -470,6 +488,23 @@ dash.calc('rec_table', {
     const is = dash.data('issues'), ol = document.getElementById('issue-list');
     ol.replaceChildren(...(is.status === 'ok' ? is.data.map((r) => el('li', null, r.issue)) : []));
   });
+})();
+</script>
+
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('.sc-nav button')], pages = [...document.querySelectorAll('.sc-page')];
+  const show = (id, push) => {
+    if (!pages.some((p) => p.id === id)) id = 'page-1';
+    pages.forEach((p) => p.classList.toggle('is-hidden', p.id !== id));
+    tabs.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.page === id)));
+    if (push) history.replaceState(null, '', '#' + id);
+    window.scrollTo(0, 0);
+    setTimeout(() => window.dispatchEvent(new Event('resize')), 0); // charts re-measure now that the page is visible
+  };
+  tabs.forEach((b) => b.addEventListener('click', () => show(b.dataset.page, true)));
+  window.addEventListener('hashchange', () => show(location.hash.slice(1), false));
+  window.addEventListener('DOMContentLoaded', () => { if (location.hash) show(location.hash.slice(1), false); });
 })();
 </script>
 
