@@ -19,6 +19,8 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .dash-skeleton{color:transparent;background:var(--cds-chart-grid);border-radius:4px;min-width:2.5rem;display:inline-block}
 .sc-foot{max-width:1280px;margin:28px auto 0;font-size:12px;color:var(--color-fg-muted)}
 @media print{body{background:#fff}.sc-card,.sc-kpi{break-inside:avoid}}
+.page-break{border:0;border-top:2px solid var(--cds-chart-axis);margin:0;width:100%}
+@media print{.page-break{break-after:page;border-top-color:#999}}
 
 
 .sc { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-lg); max-width: 1280px; margin-inline: auto; }
@@ -34,7 +36,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .sc-kpi.warn .val { color: var(--color-bad); }
 .sc-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
 .sc-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
-.sc-card .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); max-width: 100ch; }
+.sc-card .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); max-width: 160ch; }
 .sc-scroll { overflow-x: auto; }
 .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: var(--cds-gap-md); align-items: center; }
 .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 4px; }
@@ -76,6 +78,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .sc-matrix thead th:first-child { writing-mode: horizontal-tb; transform: none; text-align: left; }
 .sc-matrix .fut { background: color-mix(in srgb, var(--cds-chart-grid) 55%, transparent); }
 .sc-matrix .first-fut { border-left: 2px solid var(--cds-chart-reference); }
+.sc-matrix thead th.first-fut { border-left: 0; border-right: 2px solid var(--cds-chart-reference); }
 .sc-matrix tbody th { text-align: left; font-weight: var(--cds-font-weight-medium); white-space: nowrap; padding-right: 8px; }
 .sc-matrix tbody th .lbl { display: block; font-weight: 400; color: var(--color-fg-muted); font-size: 11px; }
 .sc-matrix tr.grp th { padding-top: var(--cds-pad-sm); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; font-size: 10px; border-bottom: 0; }
@@ -95,8 +98,6 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .pill.warn { color: var(--color-warn); border-color: var(--color-warn); }
 .pill.ok { color: var(--color-ok); border-color: var(--color-ok); }
 .issues { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px; font-size: var(--cds-font-size-body); max-width: 110ch; }
-.codes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 6px var(--cds-gap-lg); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-sm); }
-.codes b { font-weight: var(--cds-font-weight-medium); display: inline-block; min-width: 5.5rem; }
 [data-dash-source-state=empty] { color: transparent; }
 [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
 </style>
@@ -143,6 +144,34 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
     <div class='board' id='board' data-source='entries stocks'></div>
   </section>
 
+  <section class='sc-card' id='recs'>
+    <h2>Measures in force and assessment timing</h2>
+    <p class='note'>As recorded in the assessment schedule (version 1, revised November 2026), including decisions of the 2026 Commission meeting. Measure numbers and clauses were not checked against the ICCAT Compendium.</p>
+    <div class='sc-scroll' style='max-height: 36rem;'>
+      <table class='sc-table' id='rec-table' data-source='rec_table' data-row-key='stock'>
+        <thead><tr>
+          <th data-field='stock'>Stock</th>
+          <th data-field='recommendation'>Measure in force</th>
+          <th data-field='tac_period'>TAC period</th>
+          <th data-field='limit_t'>Limit (t)</th>
+          <th data-field='next_tac_revision'>Next TAC revision</th>
+          <th data-field='mse_measure'>MP / ECP</th>
+          <th data-field='planned'>Planned 2027–2032</th>
+          <th data-field='timing'>Timing basis</th>
+          <th data-field='basis'>Clause or note</th>
+        </tr></thead>
+        <tbody id='rec-body'></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class='sc-card' id='issues'>
+    <h2>Points for attention</h2>
+    <ol class='issues' id='issue-list' data-source='issues' style='margin-top: var(--cds-gap-md);'></ol>
+  </section>
+
+  <hr class='page-break'>
+
   <section class='sc-card' id='mse'>
     <h2>MSE and management procedures, 2027–2032</h2>
     <p class='note'>Stocks with an adopted MP or an MSE in development, and the MSE work planned for each year. Status checks under an MP are also counted as assessments. Other assessments of these stocks are shown dashed, for reference.</p>
@@ -173,48 +202,6 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
     </div>
   </section>
 
-  <section class='sc-card' id='recs'>
-    <h2>Measures in force and assessment timing</h2>
-    <p class='note'>As recorded in the assessment schedule (version 1, revised November 2026), including decisions of the 2026 Commission meeting. Measure numbers and clauses were not checked against the ICCAT Compendium.</p>
-    <div class='sc-scroll' style='max-height: 36rem;'>
-      <table class='sc-table' id='rec-table' data-source='rec_table' data-row-key='stock'>
-        <thead><tr>
-          <th data-field='stock'>Stock</th>
-          <th data-field='recommendation'>Measure in force</th>
-          <th data-field='tac_period'>TAC period</th>
-          <th data-field='limit_t'>Limit (t)</th>
-          <th data-field='next_tac_revision'>Next TAC revision</th>
-          <th data-field='mse_measure'>MP / ECP</th>
-          <th data-field='planned'>Planned 2027–2032</th>
-          <th data-field='timing'>Timing basis</th>
-          <th data-field='basis'>Clause or note</th>
-        </tr></thead>
-        <tbody id='rec-body'></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class='sc-card' id='issues'>
-    <h2>Points for attention</h2>
-    <ol class='issues' id='issue-list' data-source='issues' style='margin-top: var(--cds-gap-md);'></ol>
-  </section>
-
-  <section class='sc-card' id='codes'>
-    <h2>Codes and counting</h2>
-    <div class='codes'>
-      <div><b>SA</b> Full stock assessment (benchmark)</div>
-      <div><b>SA upd</b> Update: catch, size and index data added to the previous models</div>
-      <div><b>MSE stck</b> Status check under an adopted MP</div>
-      <div><b>SA DL</b> Data-limited assessment</div>
-      <div><b>MP adoption</b> Adoption of a management procedure by the Commission</div>
-      <div><b>MP rev</b> MP review: reconditioning of the operating models and review of the MP</div>
-      <div><b>MP iter</b> MP run (iteration) to calculate the TAC</div>
-      <div><b>data review</b> Data review before a planned or possible assessment</div>
-      <div><b>*</b> Conditional on the southern albacore MP being adopted in 2027</div>
-      <div><b>OM rec</b> Data update to recondition the operating models of an MSE in development (blue shark)</div>
-      <div><b>Source</b> Assessment schedule, version 1 (revised, November 2026); the 2027 blue shark update is counted as an MSE task. SBT excluded (CCSBT).</div>
-    </div>
-  </section>
 </div>
 
 <script>
@@ -364,7 +351,7 @@ dash.calc('rec_table', {
         const ass = en.data.filter((e) => e.year === yr && e.kind === 'assessment').sort((a, b) => ((b.code === 'MSE stck') - (a.code === 'MSE stck')) || (GROUPS.indexOf(a.species_group) - GROUPS.indexOf(b.species_group)));
         const oth = en.data.filter((e) => e.year === yr && e.kind !== 'assessment');
         const hd = el('div', 'yr-h'); const nsg = py.status === 'ok' ? py.data.find((d) => d.year === yr).species_groups : '';
-        hd.append(el('span', 'y', String(yr)), el('span', 'n', ass.length + (ass.length === 1 ? ' stock · ' : ' stocks · ') + nsg + (nsg === 1 ? ' Species Group' : ' Species Groups')));
+        const cnt = el('span', 'n'); cnt.append(document.createTextNode(ass.length + (ass.length === 1 ? ' stock' : ' stocks')), document.createElement('br'), document.createTextNode(nsg + (nsg === 1 ? ' Species Group' : ' Species Groups'))); hd.append(el('span', 'y', String(yr)), cnt);
         const asW = el('div', 'yr-sec'), mseW = el('div', 'yr-sec yr-mse');
         colEl.append(hd, asW, mseW);
         ass.forEach((e) => {
